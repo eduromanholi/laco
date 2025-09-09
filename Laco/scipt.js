@@ -1,4 +1,5 @@
 function media(){
-   const input
+   const input = document.getElementById('valores')
+   ('valores').value;
 
 }
